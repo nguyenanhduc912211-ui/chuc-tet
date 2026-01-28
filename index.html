@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chúc Mừng Năm Mới</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #d60000, #ffcc00);
+      color: white;
+      text-align: center;
+    }
+    .box {
+      margin-top: 100px;
+      background: rgba(255,255,255,0.2);
+      padding: 30px;
+      border-radius: 15px;
+      width: 300px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    input, button {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      width: 90%;
+      margin-top: 10px;
+      font-size: 16px;
+    }
+    button {
+      background: #ffcc00;
+      color: #a40000;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    #msg {
+      margin-top: 20px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎉 Chúc Mừng Năm Mới 🎉</h1>
+
+  <div class="box">
+    <p>Nhập tên người bạn muốn chúc:</p>
+    <input id="name" placeholder="Ví dụ: Minh">
+    <button onclick="chucTet()">Gửi lời chúc</button>
+    <div id="msg"></div>
+  </div>
+
+  <script>
+    function chucTet() {
+      let name = document.getElementById("name").value;
+      document.getElementById("msg").innerHTML =
+        name
+        ? `🌸 Chúc ${name} năm mới an khang, học tập tốt, vạn sự như ý! 🌸`
+        : "🌸 Chúc bạn năm mới an khang, hạnh phúc! 🌸";
+    }
+  </script>
+
+</body>
+</html>
